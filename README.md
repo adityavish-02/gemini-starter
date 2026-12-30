@@ -16,6 +16,9 @@ Upload images, PDFs and audio files using `client.files.upload()` and analyze th
 ### 4. Inline Data
 Read files as binary data and send them directly to Gemini using `types.Part.from_bytes()` with the appropriate MIME type.
 
+### 5. Thinking and Reasoning
+Explore Gemini's thinking capabilities by configuring the thinking budget and requesting thought summaries using `thinking_config`. Learn how to extract thought summaries from response parts when available.
+
 ## Installation
 
 pip install google-genai
